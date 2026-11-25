@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://shobhitshah1.github.io/portfolio/">Portfolio</a>
+  <a href="https://universallabs.space/">Portfolio</a>
   •
   <a href="https://linkedin.com/in/shobhit-shah-9445a321b">LinkedIn</a>
   •
