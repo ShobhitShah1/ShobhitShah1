@@ -8,10 +8,10 @@ Checkout my [Portfolio](https://universallabs.space/resume), [LinkedIn](https://
 
 - [Anything](https://anything.universallabs.space/) — Keep links, notes, images, and posts in one searchable collection ([Play Store](https://play.google.com/store/apps/details?id=app.anything.mobile), [GitHub](https://github.com/ShobhitShah1/anything))
 - [EverySpend](https://everyspend.universallabs.space/) — Local-first personal budgets, expenses, and receipt / SMS tracking ([Play Store](https://play.google.com/store/apps/details?id=com.holdmint))
-- [DailySync](https://play.google.com/store/apps/details?id=com.taskwave.dailysync) — Context-aware reminders and daily routines ([GitHub](https://github.com/ShobhitShah1/TaskWave-DailySync))
-- [Gigglam](https://play.google.com/store/apps/details?id=com.gigglam) — Collaborative editing for creators
-- [Photomontage](https://play.google.com/store/apps/details?id=com.photomontage.app) — Mobile photo editor and layered canvas ([GitHub](https://github.com/ShobhitShah1/photomontage))
-- [ARDChitram](https://play.google.com/store/apps/details?id=com.architram) — AR camera drawing and sketching ([GitHub](https://github.com/ShobhitShah1/ar-chitram))
+- [DailySync](https://play.google.com/store/apps/details?id=com.taskwave.dailysync&hl=en_IN) — Context-aware reminders and daily routines
+- [Gigglam](https://play.google.com/store/apps/details?id=com.gigglam&hl=en_IN) — Collaborative editing for creators
+- [Photomontage](https://play.google.com/store/apps/details?id=com.photomontage.app&hl=en_IN) — Mobile photo editor and layered canvas
+- [ARDChitram](https://play.google.com/store/apps/details?id=com.architram) — AR camera drawing and sketching
 
 ### AI & Android Experiments
 
