@@ -13,7 +13,3 @@ Checkout my [Portfolio](https://universallabs.space/resume), [LinkedIn](https://
 - [Photomontage](https://play.google.com/store/apps/details?id=com.photomontage.app&hl=en_IN) — Mobile photo editor and layered canvas
 - [ARDChitram](https://play.google.com/store/apps/details?id=com.architram) — AR camera drawing and sketching
 
-### AI & Android Experiments
-
-- [NOVA](https://github.com/ShobhitShah1/nove) — On-device AI assistant for Android (alarms, calendar, messages, and apps by voice or text)
-- [UNSCROLL](https://github.com/ShobhitShah1/unscroll) — Android screen-time and scroll tracker with a real-time 3D world that grows as you scroll less
